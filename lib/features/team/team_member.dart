@@ -69,7 +69,7 @@ const teamMembers = <TeamMember>[
     imagePath: 'assets/team/kris-chetry.jpg',
     bio:
         'Kris brings an organized, multilingual, and detail-oriented approach '
-        'to loan processing. She coordinates documentation and communication '
+        'to loan processing. He coordinates documentation and communication '
         'carefully to help each transaction progress smoothly toward closing.',
   ),
   TeamMember(
@@ -144,7 +144,7 @@ const teamMembers = <TeamMember>[
     imagePath: 'assets/team/durga-bhattarai.jpg',
     bio:
         'Durga has more than 15 years of experience coordinating detailed '
-        'paperwork, records, teams, and client communication. Her organization '
+        'paperwork, records, teams, and client communication. His organization '
         'and attention to detail keep loan files moving smoothly.',
   ),
 ];
